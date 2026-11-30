@@ -68,7 +68,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <Script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9624362313946800" crossOrigin="anonymous" strategy="afterInteractive" />
+        <Script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9624362313946800" crossOrigin="anonymous" strategy="beforeInteractive" />
       </head>
       <body className={inter.className}>
         <ThemeProvider>
